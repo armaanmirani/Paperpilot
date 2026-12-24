@@ -705,6 +705,11 @@ const BANK_SEED = [
 ];
 
 export function seedDatabase() {
+  // Replace the retired Gemini model saved by earlier runs
+  if (getSetting('ai_model', null) === 'gemini-2.5-flash') {
+    setSetting('ai_model', 'gemini-3.5-flash-lite');
+  }
+
   // Ensure default settings exist
   for (const [k, v] of Object.entries(DEFAULT_SETTINGS)) {
     if (getSetting(k, null) === null) {

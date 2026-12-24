@@ -222,7 +222,7 @@ export function Settings({
                     ai_provider: opt.id,
                     ai_model:
                       opt.id === 'gemini'
-                        ? 'gemini-2.5-flash'
+                        ? 'gemini-3.5-flash-lite'
                         : opt.id === 'openai'
                         ? 'gpt-4o-mini'
                         : 'local-question-bank',
@@ -243,7 +243,7 @@ export function Settings({
 
           {form.ai_provider !== 'local' && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <Field label="Model Name" hint={form.ai_provider === 'gemini' ? 'e.g. gemini-2.5-flash' : 'e.g. gpt-4o-mini'}>
+              <Field label="Model Name" hint={form.ai_provider === 'gemini' ? 'e.g. gemini-3.5-flash-lite' : 'e.g. gpt-4o-mini'}>
                 <input
                   className={cn(inputCls, 'font-mono text-xs')}
                   value={form.ai_model}

@@ -24,3 +24,7 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+src-backup/
+server-backup/
+paperpilot-src-server-full/
+*.zip

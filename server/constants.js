@@ -112,7 +112,7 @@ export const DEFAULT_SETTINGS = {
   paper_footer: 'All the best! Write neatly and show all necessary steps.',
   default_medium: 'English',
   ai_provider: 'gemini', // 'gemini' | 'openai' | 'local'
-  ai_model: 'gemini-2.5-flash',
+  ai_model: 'gemini-3.5-flash-lite',
   ai_base_url: 'https://api.openai.com/v1',
   ai_api_key: '',
   theme: 'system', // 'light' | 'dark' | 'system'

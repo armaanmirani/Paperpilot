@@ -12,7 +12,7 @@ function getAiConfig() {
   const apiKey = (s.ai_api_key || envKey || '').trim();
   const model =
     (s.ai_model || '').trim() ||
-    (provider === 'gemini' ? 'gemini-2.5-flash' : 'gpt-4o-mini');
+    (provider === 'gemini' ? 'gemini-3.5-flash-lite' : 'gpt-4o-mini');
   const baseUrl =
     (s.ai_base_url || 'https://api.openai.com/v1').trim().replace(/\/+$/, '');
 
