@@ -19,6 +19,7 @@ async function request<T>(url: string, options?: RequestInit): Promise<T> {
     ...options,
   });
 
+  if (res.status === 401) window.location.reload(); // session expired
   if (!res.ok) {
     let message = `Request failed (${res.status})`;
     try {

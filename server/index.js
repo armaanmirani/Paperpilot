@@ -17,6 +17,7 @@ import {
   UPLOADS_DIR,
 } from './db.js';
 import { seedDatabase } from './seed.js';
+import { auth } from './auth.js';
 import { QUESTION_TYPES } from './constants.js';
 import { extractTextFromFile } from './pdf.js';
 import {
@@ -34,7 +35,9 @@ initSchema();
 seedDatabase();
 
 const app = express();
+app.set('trust proxy', 1);
 app.use(cors());
+app.use('/api', auth); // password protection: must stay above all routes
 app.use(express.json({ limit: '5mb' }));
 
 // File upload setup
