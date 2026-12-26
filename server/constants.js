@@ -107,7 +107,7 @@ export const QUESTION_TYPE_MAP = Object.fromEntries(
 export const DIFFICULTIES = ['Easy', 'Medium', 'Hard', 'Mixed'];
 
 export const DEFAULT_SETTINGS = {
-  tutor_name: 'Prof. Sharma',
+  tutor_name: 'Prof. Noor',
   institute_name: 'PaperPilot Tutoring Classes',
   paper_footer: 'All the best! Write neatly and show all necessary steps.',
   default_medium: 'English',
